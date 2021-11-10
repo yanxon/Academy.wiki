@@ -1,0 +1,2 @@
+Linux:  `wget https://repo.continuum.io/archive/Anaconda3-2021.05-Linux-x86_64.sh`
+Mac: `wget https://repo.continuum.io/archive/Anaconda3-2021.05-MacOSX-x86_64.sh`
